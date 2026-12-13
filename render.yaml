@@ -9,6 +9,6 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.8
-      - key: BOT_TOKEN
+      - key: 9069874511:AAEDAvExv8Mv7aEVW2acbdPRr8FT9FehpJQ
         sync: false
         
